@@ -13,7 +13,31 @@ Hands-on Windows 11 Help Desk lab covering workstation setup, local user managem
 
 <h2>Program walk-through:</h2>
 
+<p align="center">
+Boot up my Windows 11 VM: <br/>
+<img src="https://i.imgur.com/NuJUQSh.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<br />
+<br />
+ Rename the computer:  <br/>
+<img src="https://i.imgur.com/zFqw3h9.png"  height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<br />
+<br />
+Check for windows activation: <br/>
+<img src="https://i.imgur.com/VtTU1WZ.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<br />
+<br />
+Run Windows update:  <br/>
+<img src="https://i.imgur.com/l33uyzw.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<br />
+<br />
+Create a User:  <br/>
+<img src="https://i.imgur.com/q4I00n7.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<br />
+<br />
+Placed user in administrator group:  <br/>
+<img src="https://i.imgur.com/qvAgrpa.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 
+</p>
 <!--
  ```diff
 - text in red
