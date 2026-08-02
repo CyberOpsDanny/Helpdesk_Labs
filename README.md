@@ -24,27 +24,27 @@ Windows update management, Local user account administration, User privilege man
 <h2>Program walk-through:</h2>
 
 <p align="center">
-Launch the Windows 11 Virtual Machine: <br/>
+Launch the Windows 11 Virtual Machine: Launched the Windows 11 virtual machine in VMware Workstation to begin the workstation deployment and initial system configuration process. <br/>
 <img src="https://i.imgur.com/NuJUQSh.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
- Rename the Workstation:  <br/>
+ Rename the Workstation: Renamed the workstation using a standardized naming convention to improve asset identification, inventory management, and remote administration within an enterprise environment.  <br/>
 <img src="https://i.imgur.com/zFqw3h9.png"  height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
-Verify Windows Activation: <br/>
+Verify Windows Activation: Verified the Windows activation status to ensure the operating system was properly licensed and ready for use before deployment. <br/>
 <img src="https://i.imgur.com/VtTU1WZ.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
-Install Available Windows Updates:  <br/>
+Install Available Windows Updates: Checked for and installed the latest Windows updates to ensure the system contained current security patches, bug fixes, and performance improvements.  <br/>
 <img src="https://i.imgur.com/l33uyzw.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
-Create a Local Users Account:  <br/>
+Create a Local Users Account: Created a local user account to simulate onboarding a new employee and to practice basic user account administration within Windows.  <br/>
 <img src="https://i.imgur.com/q4I00n7.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
-Assign Administrative Privileges:  <br/>
+Assign Administrative Privileges: Added the newly created user to the local Administrators group to demonstrate user privilege management and administrative access configuration.  <br/>
 <img src="https://i.imgur.com/qvAgrpa.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 
 </p>
